@@ -183,7 +183,7 @@ o+`        `-` ``..-:yooos-..----------..`
 // #endregion
 // #region --------- Map Overrides ---------------
 
-//#define MAP_OVERRIDE_DEVTEST      // Developer Testing map, by cringe
+#define MAP_OVERRIDE_DEVTEST      // Developer Testing map, by cringe
 
 //-------Special Events:
 //#define MAP_OVERRIDE_CONSTRUCTION // Construction mode
@@ -208,7 +208,7 @@ o+`        `-` ``..-:yooos-..----------..`
 //#define MAP_OVERRIDE_MUSHROOM     // Updated Mushroom
 //#define MAP_OVERRIDE_DENSITY2     // Density2 (second smallest map), by Emily
 //#define MAP_OVERRIDE_PROBSTATION  // Randomly generated map
-#define MAP_OVERRIDE_RUBI
+//#define MAP_OVERRIDE_RUBI
 
 /// Generate map screenshots for goonhub map viewer (NOT USED NORMALLY). Use together with a map override above.
 //#define GENERATE_GOONHUB_MAP
